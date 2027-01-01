@@ -1,0 +1,65 @@
+[
+    {
+        "run_id": "0d8893eb-8b50-4387-8e16-f0a77a2b792a",
+        "pipeline_name": "weather_elt",
+        "started_at": "2027-01-01T02:02:09.966575+00:00",
+        "status": "SUCCESS",
+        "source": "Open-Meteo",
+        "source_files": [
+            "brest_weather_20261230T235148Z.json",
+            "brest_weather_20261231T000608Z.json",
+            "brest_weather_20261231T003309Z.json"
+        ],
+        "input_records": 72,
+        "valid_records": 72,
+        "output_records": 24,
+        "invalid_records": 0,
+        "duplicates_removed": 48,
+        "duration_seconds": 0.711,
+        "error": null,
+        "ended_at": "2027-01-01T02:02:10.677186+00:00"
+    },
+    {
+        "run_id": "cb0d448a-e204-4447-8e31-60a32d634814",
+        "pipeline_name": "weather_elt",
+        "started_at": "2027-01-01T04:39:39.772760+00:00",
+        "status": "SUCCESS",
+        "source": "Open-Meteo",
+        "source_files": [
+            "brest_weather_20261230T235148Z.json",
+            "brest_weather_20261231T000608Z.json",
+            "brest_weather_20261231T003309Z.json",
+            "brest_weather_20270101T043938Z.json"
+        ],
+        "input_records": 96,
+        "valid_records": 96,
+        "output_records": 48,
+        "invalid_records": 0,
+        "duplicates_removed": 48,
+        "duration_seconds": 0.573,
+        "error": null,
+        "ended_at": "2027-01-01T04:39:40.346122+00:00"
+    },
+    {
+        "run_id": "dd5891ad-41bb-4cbe-b116-3b408998d4e9",
+        "pipeline_name": "weather_elt",
+        "started_at": "2027-01-01T04:42:25.696901+00:00",
+        "status": "SUCCESS",
+        "source": "Open-Meteo",
+        "source_files": [
+            "brest_weather_20261230T235148Z.json",
+            "brest_weather_20261231T000608Z.json",
+            "brest_weather_20261231T003309Z.json",
+            "brest_weather_20270101T043938Z.json",
+            "brest_weather_20270101T044224Z.json"
+        ],
+        "input_records": 120,
+        "valid_records": 120,
+        "output_records": 48,
+        "invalid_records": 0,
+        "duplicates_removed": 72,
+        "duration_seconds": 0.753,
+        "error": null,
+        "ended_at": "2027-01-01T04:42:26.449454+00:00"
+    }
+]

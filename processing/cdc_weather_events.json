@@ -1,0 +1,36 @@
+[
+  {
+    "event_id": "event-001",
+    "op": "c",
+    "city": "Brest",
+    "observation_time": "2027-01-01T10:00:00",
+    "temperature_c": 8.5
+  },
+  {
+    "event_id": "event-002",
+    "op": "u",
+    "city": "Brest",
+    "observation_time": "2027-01-01T10:00:00",
+    "temperature_c": 9.2
+  },
+  {
+    "event_id": "event-003",
+    "op": "c",
+    "city": "Quimper",
+    "observation_time": "2027-01-01T10:00:00",
+    "temperature_c": 7.5
+  },
+  {
+    "event_id": "event-004",
+    "op": "d",
+    "city": "Quimper",
+    "observation_time": "2027-01-01T10:00:00"
+  },
+  {
+    "event_id": "event-005",
+    "op": "u",
+    "city": "Brest",
+    "observation_time": "2027-01-01T10:00:00",
+    "temperature_c": 10.0
+    }
+]

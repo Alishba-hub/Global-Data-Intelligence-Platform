@@ -7,3 +7,8 @@ data/bronze/*
 data/silver/*
 data/gold/*
 !data/*/.gitkeep
+
+.venv312/
+__pycache__/
+.pytest_cache/
+.env
